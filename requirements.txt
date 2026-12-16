@@ -1,0 +1,13 @@
+# Pinned versions tested with this project. Colab installs these in the notebook's first cell.
+openai-agents==0.27.0
+gradio==6.33.1
+chromadb==1.5.9
+pypdf==6.17.0
+python-docx==1.2.0
+icalendar==7.3.3
+# Preinstalled in Colab; needed when running locally
+pandas
+matplotlib
+requests
+pydantic>=2
+notebook

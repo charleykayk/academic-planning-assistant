@@ -1,0 +1,17 @@
+# Secrets: never commit keys or your Canvas feed link
+.env
+*.key
+secrets*
+
+# Real course material and personal outputs stay on your machine
+private/
+my_syllabi/
+answer_key.csv
+answer_key_DRAFT.csv
+*.ics
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
